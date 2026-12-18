@@ -2,7 +2,7 @@
 
 本目录包含三个**相互独立**的单 Mod 一键安装补丁包，可直接把对应的 `.zip` 发给别人使用：
 
-| Mod | 压缩包（发这个即可） | 大小 | 包内 exe | 功能 |
+| Mod | 压缩包 | 大小 | 包内 exe | 功能 |
 | --- | --- | --- | --- | --- |
 | `quick_save` | `HypnostasisMod_quick_save_Patch.zip` | 9.37 MB | `HypnostasisMod_quick_save_Installer.exe`（10,022,657 B，MD5 `c15183a7ff3aef1273ccb774d8480a7d`） | 快速存读档：F5 存档到槽 90 / F9 读档；读档界面追加同款黑色 `[Quick Save]` 条目可点击加载 |
 | `auto_stack` | `HypnostasisMod_auto_stack_Patch.zip` | 9.36 MB | `HypnostasisMod_auto_stack_Installer.exe`（10,018,738 B，MD5 `671babfcc4545bddf16429b0887a1cbc`） | 背包自动堆叠、堆叠上限统一 999，额外让绳索可堆叠 |
