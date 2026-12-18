@@ -51,5 +51,3 @@
 - `--uninstall` 仅移除对应 pck；`--restore-original` 成功还原 exe 为原版哈希；`--game-dir` 无效/非 Godot exe 时安全报错（退出码 2，不改文件）；
 - 全程 `user://` 下全部 `.save` 文件 MD5 不变；隔离测试目录已删除。
 - 在本机真实游戏目录以无参方式运行 quick_save 安装器：自动定位成功，检测到已装加载器与相同 pck 后无改动（NOOP）。
-
-> 注：此处的 `.zip` 是面向分享的最小补丁包；`HypnostasisMods/README.md` 里的 `build/mods/*.pck` 与 `build_installers.py` 为源工程文件。
